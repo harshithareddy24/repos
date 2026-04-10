@@ -1,0 +1,90 @@
+/* ===== PAGE LAYOUT ===== */
+.page {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* two equal columns */
+    gap: 20px;
+    padding: 20px;
+    background-image: url(astro.jpg); /* your image */
+    background-size: cover;              /* fills entire box */
+    background-position: center;         /* center the image */
+    background-repeat: no-repeat;
+    color: aliceblue;
+    height: 100vh;
+}
+
+/* ===== LEFT & RIGHT CONTAINERS ===== */
+.in, .sign {
+    border: none;
+    border-radius: 15px;
+    padding: 20px;
+
+    
+}
+
+/* ===== FORM ROW (LABEL + INPUT) ===== */
+.form-group {
+    display: grid;
+    grid-template-columns: 120px 1fr; /* label | input */
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+/* ===== LABEL STYLE ===== */
+label {
+    font-weight: bold;
+}
+
+/* ===== INPUT FIELDS ===== */
+input {
+    width: 100%;
+    height: 40px;
+    border-radius: 8px;
+    border: 1px solid burlywood;
+    padding-left: 10px;
+    background-color: darkgrey;
+
+}
+
+/* ===== BUTTON ===== */
+button{
+    width: 100%;
+    height: 40px;
+    border-radius: 8px;
+    background-color: burlywood;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+/* ===== LOGO IMAGE ===== */
+img {
+    display: block;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    height: 100px;
+}
+
+/* ===== PASSWORD FIELD ===== */
+.password-box {
+    position: relative;
+}
+
+.password-box input {
+    padding-right: 35px;
+    flex-wrap: wrap;
+
+    
+}
+
+
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 600px) {
+    .page {
+        grid-template-columns: 1fr; /* stack columns */
+    }
+
+    .form-group {
+        grid-template-columns: 1fr; /* label above input */
+    }
+}

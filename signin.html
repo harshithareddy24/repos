@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SignIn</title>
+
+<!-- External CSS -->
+<link rel="stylesheet" href="color.css">
+</head>
+
+<body>
+
+<div class="page">
+
+    <!-- LEFT SIDE -->
+    <div class="in">
+        <h2>Socio Sports</h2>
+        <p style="font-size: 40px;font-weight: bold; text-align: start;">"The will to win is important, but the will to prepare is vital."
+-Joe Paterno</p>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="sign" style="backdrop-filter:blur(15px);"><!-- backdrop attribute makes the bg image blur-->
+        <form>
+
+            <img src="logo.jpg" alt="sociosports">
+                <h4>Login Here!</h4>
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name">
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" 
+                pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" required>
+            </div>
+
+            <div class="form-group">
+                <label>Password</label>
+                <div class="password-box">
+                    <input type="password" placeholder="Enter password">
+                    
+                </div>
+            </div>
+
+            <button>Submit</button>
+
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>

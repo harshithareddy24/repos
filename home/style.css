@@ -1,0 +1,270 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+nav {
+    background-color: burlywood;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+
+.logo img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+
+nav ul li a:hover {
+    background-color: white;
+    color: burlywood;
+    border-radius: 5px;
+}
+
+
+
+.text {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    gap: 20px;
+}
+
+
+.div2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+.div1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px;
+    gap: 10px;
+}
+
+
+
+
+.side-img {
+    width: 600px;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: 0.3s;
+    display: flex;
+}
+
+.side-img:hover {
+    transform: scale(1.06);
+}
+
+
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat( 5, 1fr);
+    gap: 20px;
+    padding: 10px;
+}
+
+.grid div {
+    height:200px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+    padding-top:10px ;
+    color: rgb(255, 255, 255);
+    font-weight:bold;
+    background-size: 100% 100%;
+    
+    
+}
+
+
+
+footer a{
+text-decoration: none;
+color: black;
+font-weight: 100;
+}
+h1{
+    padding-top: 30px;
+    font-weight: 700;
+    font-size: 32px;
+    color:rgb(203, 245, 34);
+    text-align: center;
+    text-transform:capitalize;
+    
+    
+}
+h2{
+    font-size: 32px;
+    font-weight: 700;
+    font-size: 32px;
+    color:rgb(252, 55, 25);
+    text-align: center;
+    text-transform:capitalize;
+    text-shadow: 0 0 10px rgb(220, 231, 30);
+
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #0C0F12;
+    color: #FCFCFD;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.hero {
+    position: relative;
+    width: 90%;
+    max-width: 1200px;
+    height: 600px;
+    background: linear-gradient(rgba(12, 15, 18, 0.4), rgba(12, 15, 18, 0.4)), 
+                url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&q=80&w=1200');
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.hero-content {
+    margin-top: auto;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #848B92;
+    letter-spacing: 3px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 80px;
+    line-height: 0.9;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+
+.highlight {
+    color: #FF5F1F; /* Colorful Orange Accent */
+    text-shadow: 0 0 20px rgba(255, 95, 31, 0.3);
+}
+
+.bottom-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.description {
+    font-size: 18px;
+    color: #CED4DA;
+    line-height: 1.5;
+    max-width: 400px;
+}
+
+.cta-button {
+    background-color: #FCFCFD;
+    color: #0C0F12;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    transform: scale(1.05);
+    background-color: #FF5F1F;
+    color: #fff;
+}
+
+.arrow {
+    margin-left: 10px;
+    font-size: 18px;
+}
+
+:root {
+    --border: 4px solid #222;
+    --shadow: 8px 8px 0px rgba(0,0,0,0.15);
+    --awning-red: #ff4757;
+    --awning-white: #ffffff;
+    --font-main: 'Comic Sans MS', 'Chalkboard SE', sans-serif;
+}
+
+
+
+
+
